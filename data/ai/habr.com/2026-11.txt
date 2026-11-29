@@ -66,6 +66,8 @@ https://habr.com/ru/articles/1112944/
 https://habr.com/ru/articles/1113400/
 https://habr.com/ru/articles/1113434/
 https://habr.com/ru/articles/1113448/
+https://habr.com/ru/articles/1113528/
+https://habr.com/ru/articles/1113558/
 https://habr.com/ru/companies/3opinion/articles/1101730/
 https://habr.com/ru/companies/bhv_publishing/articles/1102644/
 https://habr.com/ru/companies/bitrix/articles/1101856/
@@ -76,6 +78,7 @@ https://habr.com/ru/companies/domclick/articles/1111484/
 https://habr.com/ru/companies/gigapisar/articles/1105184/
 https://habr.com/ru/companies/globalsign/articles/1108102/
 https://habr.com/ru/companies/glowbyte/articles/1112128/
+https://habr.com/ru/companies/gptunnel/articles/1113662/
 https://habr.com/ru/companies/h3llo_cloud/articles/1103976/
 https://habr.com/ru/companies/hexlet/articles/1103584/
 https://habr.com/ru/companies/lukit_ru/articles/1107522/
@@ -122,6 +125,7 @@ https://habr.com/ru/companies/selectel/articles/1108698/
 https://habr.com/ru/companies/selectel/articles/1109694/
 https://habr.com/ru/companies/selectel/articles/1110292/
 https://habr.com/ru/companies/selectel/articles/1111528/
+https://habr.com/ru/companies/selectel/articles/1111748/
 https://habr.com/ru/companies/selectel/articles/1112066/
 https://habr.com/ru/companies/shtab/articles/1103050/
 https://habr.com/ru/companies/shtab/articles/1104508/
