@@ -1,3 +1,4 @@
 https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm
 https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm
+https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm
 https://www.meziantou.net/rotating-skewing-and-filtering-images.htm
