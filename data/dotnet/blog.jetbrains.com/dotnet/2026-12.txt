@@ -1,1 +1,2 @@
 https://blog.jetbrains.com/dotnet/2026/12/01/dotinsights-december-2026/
+https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/
