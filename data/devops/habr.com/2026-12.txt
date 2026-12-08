@@ -1,5 +1,6 @@
 https://habr.com/ru/companies/aenix/articles/1116134/
 https://habr.com/ru/companies/flant/articles/1112566/
+https://habr.com/ru/companies/jetinfosystems/articles/1117242/
 https://habr.com/ru/companies/ruvds/articles/1113216/
 https://habr.com/ru/companies/ruvds/articles/1116010/
 https://habr.com/ru/companies/selectel/articles/1112698/
@@ -9,4 +10,5 @@ https://habr.com/ru/companies/selectel/articles/1114906/
 https://habr.com/ru/companies/timeweb/articles/1109108/
 https://habr.com/ru/companies/timeweb/articles/1110926/
 https://habr.com/ru/companies/vk/articles/1115060/
+https://habr.com/ru/companies/yandex/articles/1114080/
 https://habr.com/ru/companies/yandex/articles/1115528/
