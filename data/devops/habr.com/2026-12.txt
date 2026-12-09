@@ -1,3 +1,4 @@
+https://habr.com/ru/articles/1117682/
 https://habr.com/ru/companies/aenix/articles/1116134/
 https://habr.com/ru/companies/flant/articles/1112566/
 https://habr.com/ru/companies/jetinfosystems/articles/1117242/
@@ -12,3 +13,4 @@ https://habr.com/ru/companies/timeweb/articles/1110926/
 https://habr.com/ru/companies/vk/articles/1115060/
 https://habr.com/ru/companies/yandex/articles/1114080/
 https://habr.com/ru/companies/yandex/articles/1115528/
+https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1107098/

@@ -1,3 +1,4 @@
+https://www.meziantou.net/exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm
 https://www.meziantou.net/exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm
 https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm
 https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm
