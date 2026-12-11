@@ -1,2 +1,3 @@
+https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/
 https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/
 https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/
