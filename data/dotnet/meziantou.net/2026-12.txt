@@ -4,6 +4,7 @@ https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-
 https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm
 https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm
 https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm
+https://www.meziantou.net/exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm
 https://www.meziantou.net/fuzzing-dotnet-libraries-with-sharpfuzz.htm
 https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm
 https://www.meziantou.net/rotating-skewing-and-filtering-images.htm
