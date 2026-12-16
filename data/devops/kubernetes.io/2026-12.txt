@@ -1,3 +1,4 @@
 https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
 https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
 https://kubernetes.io/blog/2026/12/15/sorona-statement/
+https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
