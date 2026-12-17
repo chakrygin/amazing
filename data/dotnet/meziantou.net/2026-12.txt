@@ -5,6 +5,7 @@ https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-r
 https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm
 https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm
 https://www.meziantou.net/exploring-meziantou-framework-running-javascript-in-dotnet.htm
+https://www.meziantou.net/exploring-meziantou-framework-running-webassembly-modules-in-dotnet.htm
 https://www.meziantou.net/exploring-meziantou-framework-sanitizing-untrusted-html.htm
 https://www.meziantou.net/exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm
 https://www.meziantou.net/fuzzing-dotnet-libraries-with-sharpfuzz.htm
