@@ -3,3 +3,4 @@ https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/
 https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/
 https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/
 https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/
+https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/

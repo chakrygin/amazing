@@ -4,3 +4,4 @@ https://kubernetes.io/blog/2026/12/15/sorona-statement/
 https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
 https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
 https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/
+https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/
