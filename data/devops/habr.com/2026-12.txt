@@ -27,6 +27,7 @@ https://habr.com/ru/companies/vk/articles/1115060/
 https://habr.com/ru/companies/vktech/articles/1118292/
 https://habr.com/ru/companies/vktech/articles/1121348/
 https://habr.com/ru/companies/yadro/articles/1120852/
+https://habr.com/ru/companies/yadro/articles/1123444/
 https://habr.com/ru/companies/yandex/articles/1114080/
 https://habr.com/ru/companies/yandex/articles/1115528/
 https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1107098/
