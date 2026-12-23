@@ -1,1 +1,2 @@
 https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/
+https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/
