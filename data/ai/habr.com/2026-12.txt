@@ -37,6 +37,7 @@ https://habr.com/ru/companies/oxygendc/articles/1119070/
 https://habr.com/ru/companies/profi_ru/articles/1116466/
 https://habr.com/ru/companies/ru_mts/articles/1115270/
 https://habr.com/ru/companies/ru_mts/articles/1116780/
+https://habr.com/ru/companies/ru_mts/articles/1120878/
 https://habr.com/ru/companies/ruvds/articles/1112868/
 https://habr.com/ru/companies/ruvds/articles/1113216/
 https://habr.com/ru/companies/ruvds/articles/1115494/
@@ -49,7 +50,9 @@ https://habr.com/ru/companies/ruvds/articles/1118770/
 https://habr.com/ru/companies/ruvds/articles/1118862/
 https://habr.com/ru/companies/ruvds/articles/1121404/
 https://habr.com/ru/companies/ruvds/articles/1121716/
+https://habr.com/ru/companies/ruvds/articles/1124676/
 https://habr.com/ru/companies/sberbank/articles/1112484/
+https://habr.com/ru/companies/sberbank/articles/1122068/
 https://habr.com/ru/companies/selectel/articles/1113920/
 https://habr.com/ru/companies/selectel/articles/1114742/
 https://habr.com/ru/companies/selectel/articles/1114906/
