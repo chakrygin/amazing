@@ -32,6 +32,7 @@ https://habr.com/ru/articles/1123566/
 https://habr.com/ru/articles/1123926/
 https://habr.com/ru/articles/1124392/
 https://habr.com/ru/companies/bothub/articles/1122308/
+https://habr.com/ru/companies/gptunnel/articles/1124896/
 https://habr.com/ru/companies/otus/articles/1116058/
 https://habr.com/ru/companies/otus/articles/1119056/
 https://habr.com/ru/companies/oxygendc/articles/1119070/
@@ -69,3 +70,4 @@ https://habr.com/ru/companies/yandex/articles/1118376/
 https://habr.com/ru/companies/yandex/articles/1118432/
 https://habr.com/ru/companies/yandex/articles/1119812/
 https://habr.com/ru/companies/yandex/articles/1120336/
+https://habr.com/ru/companies/yandex/articles/1123600/
