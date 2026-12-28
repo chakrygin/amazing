@@ -6,6 +6,7 @@ https://habr.com/ru/articles/1115760/
 https://habr.com/ru/articles/1115910/
 https://habr.com/ru/articles/1116592/
 https://habr.com/ru/articles/1116628/
+https://habr.com/ru/articles/1116642/
 https://habr.com/ru/articles/1116666/
 https://habr.com/ru/articles/1117168/
 https://habr.com/ru/articles/1117338/
@@ -35,6 +36,7 @@ https://habr.com/ru/articles/1124934/
 https://habr.com/ru/articles/1125216/
 https://habr.com/ru/articles/1125546/
 https://habr.com/ru/articles/1125552/
+https://habr.com/ru/articles/1125730/
 https://habr.com/ru/companies/bothub/articles/1122308/
 https://habr.com/ru/companies/gptunnel/articles/1124896/
 https://habr.com/ru/companies/otus/articles/1116058/
