@@ -2,12 +2,15 @@ https://habr.com/ru/articles/1117682/
 https://habr.com/ru/articles/1120148/
 https://habr.com/ru/articles/1121652/
 https://habr.com/ru/articles/1125294/
+https://habr.com/ru/articles/1126758/
 https://habr.com/ru/companies/aenix/articles/1116134/
 https://habr.com/ru/companies/flant/articles/1112566/
 https://habr.com/ru/companies/flant/articles/1117190/
 https://habr.com/ru/companies/flant/articles/1122802/
 https://habr.com/ru/companies/habr_career/articles/1121762/
 https://habr.com/ru/companies/jetinfosystems/articles/1117242/
+https://habr.com/ru/companies/postgrespro/articles/1126038/
+https://habr.com/ru/companies/postgrespro/articles/1126720/
 https://habr.com/ru/companies/ruvds/articles/1113216/
 https://habr.com/ru/companies/ruvds/articles/1116010/
 https://habr.com/ru/companies/ruvds/articles/1118702/
@@ -33,6 +36,8 @@ https://habr.com/ru/companies/timeweb/articles/1124630/
 https://habr.com/ru/companies/vk/articles/1115060/
 https://habr.com/ru/companies/vktech/articles/1118292/
 https://habr.com/ru/companies/vktech/articles/1121348/
+https://habr.com/ru/companies/vktech/articles/1121806/
+https://habr.com/ru/companies/vktech/articles/1121810/
 https://habr.com/ru/companies/yadro/articles/1120852/
 https://habr.com/ru/companies/yadro/articles/1123444/
 https://habr.com/ru/companies/yandex/articles/1114080/
