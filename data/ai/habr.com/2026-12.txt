@@ -44,6 +44,7 @@ https://habr.com/ru/articles/1126672/
 https://habr.com/ru/companies/bothub/articles/1122308/
 https://habr.com/ru/companies/datasapience/articles/1126132/
 https://habr.com/ru/companies/gptunnel/articles/1124896/
+https://habr.com/ru/companies/ods/articles/1127084/
 https://habr.com/ru/companies/otus/articles/1116058/
 https://habr.com/ru/companies/otus/articles/1119056/
 https://habr.com/ru/companies/oxygendc/articles/1119070/
@@ -66,6 +67,7 @@ https://habr.com/ru/companies/ruvds/articles/1121716/
 https://habr.com/ru/companies/ruvds/articles/1124676/
 https://habr.com/ru/companies/sberbank/articles/1112484/
 https://habr.com/ru/companies/sberbank/articles/1122068/
+https://habr.com/ru/companies/sberbank/articles/1126662/
 https://habr.com/ru/companies/selectel/articles/1113920/
 https://habr.com/ru/companies/selectel/articles/1114742/
 https://habr.com/ru/companies/selectel/articles/1114906/
@@ -74,6 +76,7 @@ https://habr.com/ru/companies/selectel/articles/1117002/
 https://habr.com/ru/companies/selectel/articles/1117970/
 https://habr.com/ru/companies/selectel/articles/1120424/
 https://habr.com/ru/companies/selectel/articles/1124132/
+https://habr.com/ru/companies/selectel/articles/1124788/
 https://habr.com/ru/companies/timeweb/articles/1115282/
 https://habr.com/ru/companies/timeweb/articles/1124630/
 https://habr.com/ru/companies/yandex/articles/1114568/
